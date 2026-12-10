@@ -1,8 +1,8 @@
-# Превью для соцсетей строит бот LinkedIn (LinkedInBot) и уважает robots.txt.
-# Пускаем только его – тогда в посте разворачивается карточка со ссылки.
-# Всем остальным (*) по-прежнему закрыто: сайт не попадает в поиск (NDA).
+# Thumbnail portfolio at the root is open to crawlers.
+# Product-design work in /design/ is hidden from search (NDA);
+# LinkedInBot can still render previews of either site.
 User-agent: LinkedInBot
 Allow: /
 
 User-agent: *
-Disallow: /
+Disallow: /design/
