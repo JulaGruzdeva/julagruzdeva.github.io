@@ -8,25 +8,23 @@ const WORK = [
   { slug: "just-1-folder",        title: "Just 1 Folder",               meta: "Redesign · Grace Leung" },
   { slug: "nvidia-puppet-master", title: "NVIDIA",                      meta: "Concept" },
   { slug: "claude-os",            title: "The New Claude OS",           meta: "Redesign · Chase AI" },
-  { slug: "something-on-board",   title: "Something On Board",          meta: "Redesign · Bhankas Podcast" },
-  { slug: "i-almost-died",        title: "I Almost Died",               meta: "Concept" },
-  { slug: "inside-openai",        title: "Inside OpenAI",               meta: "Concept" },
   { slug: "i-hired-grok",         title: "I Hired Grok",                meta: "Redesign · Sabrina Ramonov" },
-  { slug: "insane-combo",         title: "Insane Combo",                meta: "Redesign · AI Jason" },
-  { slug: "price-of-parenthood",  title: "The Price of Parenthood",     meta: "Concept" },
+  { slug: "inside-openai",        title: "Inside OpenAI",               meta: "Concept" },
   { slug: "1-in-4-million",       title: "1 in 4,000,000",              meta: "Concept" },
-  { slug: "100m-diamond",         title: "$100,000,000",                meta: "Concept" },
   { slug: "moomin-winter",        title: "Moomintroll: Winter's Warmth", meta: "Redesign · Gab Smolders" },
+  { slug: "100m-diamond",         title: "$100,000,000",                meta: "Concept" },
   { slug: "fast-food-battle",     title: "Fast Food Battle",            meta: "Concept" },
+  { slug: "i-almost-died",        title: "I Almost Died",               meta: "Concept" },
   { slug: "too-expensive",        title: "Too Expensive",               meta: "Concept" },
+  { slug: "insane-combo",         title: "Insane Combo",                meta: "Redesign · AI Jason" },
   { slug: "i-fired-my-editor",    title: "I Fired My Editor",           meta: "Concept" },
+  { slug: "something-on-board",   title: "Something On Board",          meta: "Redesign · Bhankas Podcast" },
   { slug: "us-china-ai",          title: "US and China AI Domination?", meta: "Concept" },
-  { slug: "24h-rich",             title: "24H Rich",                    meta: "Concept" },
-  { slug: "no-limits",            title: "No Limits",                   meta: "Concept" },
-  { slug: "dark-corridor",        title: "The Corridor",                meta: "Concept" },
   { slug: "sonic",                title: "Sonic",                       meta: "Concept" },
   { slug: "7-days-to-hours",      title: "7 Days → Hours",              meta: "Concept" },
   { slug: "resume-rejected",      title: "С таким не берут",            meta: "Concept · Russian" },
+  { slug: "dark-corridor",        title: "The Corridor",                meta: "Concept" },
+  { slug: "no-limits",            title: "No Limits",                   meta: "Concept" },
 ];
 
 // The work the page "dives into" under the hero, with a dark tone of its key colour
@@ -83,7 +81,7 @@ const GALLERY = WORK.filter(w => w !== HERO);
 const perRow = rowSizes(GALLERY.length).flatMap(size => Array(size).fill(size));
 
 // on small screens, collapse the grid after this work and reveal the rest on tap
-const CUTOFF = GALLERY.findIndex(w => w.slug === "too-expensive");
+const CUTOFF = GALLERY.findIndex(w => w.slug === "something-on-board");
 GALLERY.forEach((w, i) => {
   const el = document.createElement("article");
   // the first row is on the first screen: no reveal animation there
